@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "date": "2026-11-30",
+  "gameNumber": 153,
+  "generatedAt": "2026-11-30T07:46:06.894Z",
+  "model": "gemini-3.5-flash-lite",
+  "generationMode": "fallback",
+  "questions": [
+    {
+      "id": "2026-11-30-01",
+      "category": "people",
+      "prompt": "How many kilometres of blood vessels are in the human body?",
+      "answer": 100000,
+      "unit": "kilometres",
+      "reasoning": [
+        "Arteries and veins are only the start — billions of capillaries do most of the length.",
+        "Laid end to end they would circle the Earth more than twice."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-11-30-02",
+      "category": "geography",
+      "prompt": "How many countries are there in Africa?",
+      "answer": 54,
+      "unit": "countries",
+      "reasoning": [
+        "Africa has 54 fully recognised states — more than any other continent.",
+        "The world total is 195, so Africa holds over a quarter of them."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-11-30-03",
+      "category": "geography",
+      "prompt": "How many people live in the Tokyo metropolitan area?",
+      "answer": 37000000,
+      "unit": "people",
+      "reasoning": [
+        "Greater Tokyo holds about a third of Japan's population.",
+        "It is the largest urban area on Earth — more people than all of Canada."
+      ],
+      "difficulty": 2
+    }
+  ]
+}
