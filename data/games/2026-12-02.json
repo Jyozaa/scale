@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "date": "2026-12-02",
+  "gameNumber": 155,
+  "generatedAt": "2026-12-02T21:14:37.654Z",
+  "model": "gemini-3.5-flash-lite",
+  "generationMode": "fallback",
+  "questions": [
+    {
+      "id": "2026-12-02-01",
+      "category": "food",
+      "prompt": "How many cups of tea are drunk in Britain each day?",
+      "answer": 100000000,
+      "unit": "cups",
+      "reasoning": [
+        "About 67 million residents averaging well over a cup each — builders' brews, afternoon teas and everything between.",
+        "The kettle rarely rests."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-02-02",
+      "category": "people",
+      "prompt": "How many bones are in the adult human body?",
+      "answer": 206,
+      "unit": "bones",
+      "reasoning": [
+        "Babies start with ~300, but many fuse as we grow.",
+        "Half of the adult total sits in the hands and feet alone."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-02-03",
+      "category": "space",
+      "prompt": "How many minutes does sunlight take to reach the Earth?",
+      "answer": 8,
+      "unit": "minutes",
+      "reasoning": [
+        "Light travels 300,000 km per second and the Sun is ~150 million km away.",
+        "Divide the two and you get just over 8 minutes."
+      ],
+      "difficulty": 2
+    }
+  ]
+}
