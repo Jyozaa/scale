@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "date": "2026-12-06",
+  "gameNumber": 159,
+  "generatedAt": "2026-12-06T07:03:55.892Z",
+  "model": "gemini-3.5-flash-lite",
+  "generationMode": "fallback",
+  "questions": [
+    {
+      "id": "2026-12-06-01",
+      "category": "geography",
+      "prompt": "How many public library outlets are there in the United States?",
+      "answer": 16000,
+      "unit": "libraries",
+      "reasoning": [
+        "There are ~3,000 counties in the US, each with a handful of branches on average.",
+        "The official count of outlets is a little over 16,000."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-06-02",
+      "category": "food",
+      "prompt": "How many cups of coffee are drunk worldwide each day?",
+      "answer": 2000000000,
+      "unit": "cups",
+      "reasoning": [
+        "Roughly a billion coffee drinkers on Earth, averaging about two cups each.",
+        "It is one of the most consumed drinks on the planet."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-06-03",
+      "category": "people",
+      "prompt": "How many steps does the average adult take in a day?",
+      "answer": 7500,
+      "unit": "steps",
+      "reasoning": [
+        "A brisk 30-minute walk is about 3,500 steps.",
+        "Add pottering around home, work and errands and most studies land between 5,000 and 8,000."
+      ],
+      "difficulty": 2
+    }
+  ]
+}
