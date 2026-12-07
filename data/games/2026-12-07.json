@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "date": "2026-12-07",
+  "gameNumber": 160,
+  "generatedAt": "2026-12-07T07:41:01.646Z",
+  "model": "gemini-3.5-flash-lite",
+  "generationMode": "fallback",
+  "questions": [
+    {
+      "id": "2026-12-07-01",
+      "category": "nature",
+      "prompt": "How many ants are on Earth?",
+      "answer": 20000000000000000,
+      "unit": "ants",
+      "reasoning": [
+        "About 2.5 million ants for every human.",
+        "Ecologists reached this by sampling leaf litter worldwide and scaling up — the total biomass rivals humanity's."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-07-02",
+      "category": "geography",
+      "prompt": "How long is the Great Wall of China, in kilometres?",
+      "answer": 21000,
+      "unit": "kilometres",
+      "reasoning": [
+        "All branches and trenches measured together stretch halfway around the Earth.",
+        "Walking it end to end would take well over a year."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-07-03",
+      "category": "people",
+      "prompt": "How many steps does the average adult take in a day?",
+      "answer": 7500,
+      "unit": "steps",
+      "reasoning": [
+        "A brisk 30-minute walk is about 3,500 steps.",
+        "Add pottering around home, work and errands and most studies land between 5,000 and 8,000."
+      ],
+      "difficulty": 2
+    }
+  ]
+}
