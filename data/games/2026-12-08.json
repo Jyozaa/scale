@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "date": "2026-12-08",
+  "gameNumber": 161,
+  "generatedAt": "2026-12-08T10:43:00.254Z",
+  "model": "gemini-3.5-flash-lite",
+  "generationMode": "llm",
+  "questions": [
+    {
+      "prompt": "How many total individual grains of rock salt are contained within a standard 25-kilogram commercial bag of coarse rock salt used for winter road de-icing?",
+      "answer": 125000000,
+      "unit": "grains",
+      "category": "infrastructure",
+      "reasoning": [
+        "A 25-kilogram bag contains 25,000 grams of coarse salt.",
+        "A single grain of coarse rock salt weighs approximately 0.0002 grams.",
+        "Dividing 25,000 grams by 0.0002 grams per grain yields 125,000,000 grains."
+      ],
+      "difficulty": 2,
+      "id": "2026-12-08-01"
+    },
+    {
+      "prompt": "How many total individual woolly fibers are spun into all blankets manufactured across textile mills in Scotland in a single year?",
+      "answer": 850000000000,
+      "unit": "fibers",
+      "category": "manufacturing",
+      "reasoning": [
+        "Scottish textile mills produce roughly 2,000,000 woolen blankets annually.",
+        "A single standard wool blanket weighs about 1.5 kilograms, containing millions of individual yarn strands.",
+        "Multiplying 2,000,000 blankets by the estimated 425,000 fibers per blanket gives 850,000,000,000 total fibers."
+      ],
+      "difficulty": 3,
+      "id": "2026-12-08-02"
+    },
+    {
+      "prompt": "How many total individual red blood cells are produced by the bone marrow of an average healthy adult human over the course of a single year?",
+      "answer": 73000000000000,
+      "unit": "cells",
+      "category": "science",
+      "reasoning": [
+        "Human bone marrow produces approximately 2,000,000 new red blood cells every single second.",
+        "There are 86,400 seconds in a standard twenty-four-hour day, resulting in about 172,800,000,000 cells produced daily.",
+        "Multiplying the daily production by 365 days in a year gives roughly 73,000,000,000,000 total red blood cells."
+      ],
+      "difficulty": 2,
+      "id": "2026-12-08-03"
+    }
+  ]
+}
