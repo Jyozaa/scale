@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "date": "2026-12-09",
+  "gameNumber": 162,
+  "generatedAt": "2026-12-09T10:56:12.202Z",
+  "model": "gemini-3.5-flash-lite",
+  "generationMode": "fallback",
+  "questions": [
+    {
+      "id": "2026-12-09-01",
+      "category": "geography",
+      "prompt": "How many seconds are in a year?",
+      "answer": 31536000,
+      "unit": "seconds",
+      "reasoning": [
+        "60 × 60 × 24 × 365 = 31,536,000.",
+        "A handy trick: π × 10⁷ ≈ 31.4 million gets you within half a percent."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-09-02",
+      "category": "people",
+      "prompt": "How many words are in the English language?",
+      "answer": 170000,
+      "unit": "words",
+      "reasoning": [
+        "The Oxford English Dictionary lists ~170,000 words in current use.",
+        "An educated adult actively uses only 20,000–30,000 of them."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-09-03",
+      "category": "technology",
+      "prompt": "How many letters fit in a standard SMS message?",
+      "answer": 160,
+      "unit": "characters",
+      "reasoning": [
+        "The 160-character limit came from a 1980s engineer's test message format — short enough to fit the signalling channel, long enough for a thought."
+      ],
+      "difficulty": 2
+    }
+  ]
+}
