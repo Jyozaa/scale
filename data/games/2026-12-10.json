@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "date": "2026-12-10",
+  "gameNumber": 163,
+  "generatedAt": "2026-12-10T14:09:30.203Z",
+  "model": "gemini-3.5-flash-lite",
+  "generationMode": "fallback",
+  "questions": [
+    {
+      "id": "2026-12-10-01",
+      "category": "transport",
+      "prompt": "How many commercial flights take off around the world each day?",
+      "answer": 100000,
+      "unit": "flights",
+      "reasoning": [
+        "The busiest airports handle ~1,500 departures a day each, and there are thousands of airports.",
+        "Trackers typically count 90,000–110,000 daily flights."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-10-02",
+      "category": "food",
+      "prompt": "How many cups of coffee are drunk worldwide each day?",
+      "answer": 2000000000,
+      "unit": "cups",
+      "reasoning": [
+        "Roughly a billion coffee drinkers on Earth, averaging about two cups each.",
+        "It is one of the most consumed drinks on the planet."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-10-03",
+      "category": "geography",
+      "prompt": "How many bricks are in the Empire State Building?",
+      "answer": 10000000,
+      "unit": "bricks",
+      "reasoning": [
+        "The tower has about 200,000 cubic feet of masonry set into its steel frame.",
+        "A standard brick plus mortar fills roughly that volume ten million times over."
+      ],
+      "difficulty": 2
+    }
+  ]
+}
