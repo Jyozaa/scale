@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "date": "2026-12-11",
+  "gameNumber": 164,
+  "generatedAt": "2026-12-11T14:44:36.111Z",
+  "model": "gemini-3.5-flash-lite",
+  "generationMode": "fallback",
+  "questions": [
+    {
+      "id": "2026-12-11-01",
+      "category": "people",
+      "prompt": "How many steps does the average adult take in a day?",
+      "answer": 7500,
+      "unit": "steps",
+      "reasoning": [
+        "A brisk 30-minute walk is about 3,500 steps.",
+        "Add pottering around home, work and errands and most studies land between 5,000 and 8,000."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-11-02",
+      "category": "space",
+      "prompt": "How many stars are in the Milky Way?",
+      "answer": 200000000000,
+      "unit": "stars",
+      "reasoning": [
+        "Astronomers weigh the galaxy by its light and motion, then divide by a typical star's mass.",
+        "Estimates range from 100 to 400 billion."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-11-03",
+      "category": "food",
+      "prompt": "How many cups of tea are drunk in Britain each day?",
+      "answer": 100000000,
+      "unit": "cups",
+      "reasoning": [
+        "About 67 million residents averaging well over a cup each — builders' brews, afternoon teas and everything between.",
+        "The kettle rarely rests."
+      ],
+      "difficulty": 2
+    }
+  ]
+}
