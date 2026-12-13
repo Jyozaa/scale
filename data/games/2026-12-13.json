@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "date": "2026-12-13",
+  "gameNumber": 166,
+  "generatedAt": "2026-12-13T13:00:42.184Z",
+  "model": "gemini-3.5-flash-lite",
+  "generationMode": "llm",
+  "questions": [
+    {
+      "prompt": "How many bones are in the adult human hand and wrist combined?",
+      "answer": 27,
+      "unit": "bones",
+      "category": "science",
+      "reasoning": [
+        "The wrist contains 8 carpal bones arranged in two rows.",
+        "The palm contains 5 metacarpal bones.",
+        "The fingers contain 14 phalanges in total.",
+        "Adding them together gives 8 plus 5 plus 14 equals 27 bones."
+      ],
+      "difficulty": 2,
+      "id": "2026-12-13-01"
+    },
+    {
+      "prompt": "How many miles is the average distance from the Earth to the Moon?",
+      "answer": 238900,
+      "unit": "miles",
+      "category": "space",
+      "reasoning": [
+        "Light takes approximately 1.3 seconds to travel from the Moon to Earth.",
+        "Multiplying the speed of light by 1.3 seconds gives an average distance of about 384400 kilometres.",
+        "Converting kilometres to miles by dividing by 1.6 gives approximately 238900 miles."
+      ],
+      "difficulty": 2,
+      "id": "2026-12-13-02"
+    },
+    {
+      "prompt": "How many official episodes are in a standard broadcast season of a US television series with a weekly airing schedule over 9 months?",
+      "answer": 22,
+      "unit": "episodes",
+      "category": "entertainment",
+      "reasoning": [
+        "A typical standard network television season spans about 36 to 40 weeks from autumn to spring.",
+        "Networks include periodic holiday breaks, special broadcasts, and reruns that span roughly 12 to 16 non-airing weeks.",
+        "Subtracting the non-airing weeks from the total span leaves approximately 22 active broadcast weeks, resulting in 22 episodes."
+      ],
+      "difficulty": 1,
+      "id": "2026-12-13-03"
+    }
+  ]
+}
