@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "date": "2026-12-14",
+  "gameNumber": 167,
+  "generatedAt": "2026-12-14T13:40:56.815Z",
+  "model": "gemini-3.5-flash-lite",
+  "generationMode": "llm",
+  "questions": [
+    {
+      "prompt": "How many total kilograms of raw sweet cherries are harvested across all commercial orchards in Chile in a single year?",
+      "answer": 500000000,
+      "unit": "kilograms",
+      "category": "agriculture",
+      "reasoning": [
+        "Chile is a major southern hemisphere exporter of cherries with tens of thousands of hectares dedicated to orchards.",
+        "Average yields are roughly 10,000 to 15,000 kilograms per hectare across large commercial farms.",
+        "Total production reaches roughly half a million tonnes, meaning 500,000,000 kilograms annually."
+      ],
+      "difficulty": 2,
+      "id": "2026-12-14-01"
+    },
+    {
+      "prompt": "How many total litres of fuel are consumed by all commercial freight locomotives operating on Class I railroad networks across the United States in a single year?",
+      "answer": 11350000000,
+      "unit": "litres",
+      "category": "transport",
+      "reasoning": [
+        "Class I railroads in the US consume roughly 3 billion gallons of diesel fuel annually.",
+        "One US gallon is approximately 3.785 litres, giving about 11.35 billion litres.",
+        "Multiplying yields approximately 11,350,000,000 litres."
+      ],
+      "difficulty": 3,
+      "id": "2026-12-14-02"
+    },
+    {
+      "prompt": "How many total individual pages are contained within all bound hardback legal code statute books published for federal laws in Canada in a single complete set?",
+      "answer": 15000,
+      "unit": "pages",
+      "category": "law",
+      "reasoning": [
+        "Federal statutes in Canada span several large volumes of consolidated acts and amendments.",
+        "A typical hardback legal volume contains around 1,000 to 1,500 pages of dense text.",
+        "A complete set spanning roughly 10 to 12 major statute volumes accumulates to about 15,000 total pages."
+      ],
+      "difficulty": 2,
+      "id": "2026-12-14-03"
+    }
+  ]
+}
