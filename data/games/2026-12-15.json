@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "date": "2026-12-15",
+  "gameNumber": 168,
+  "generatedAt": "2026-12-15T19:18:52.016Z",
+  "model": "gemini-3.5-flash-lite",
+  "generationMode": "fallback",
+  "questions": [
+    {
+      "id": "2026-12-15-01",
+      "category": "people",
+      "prompt": "How many kilometres of blood vessels are in the human body?",
+      "answer": 100000,
+      "unit": "kilometres",
+      "reasoning": [
+        "Arteries and veins are only the start — billions of capillaries do most of the length.",
+        "Laid end to end they would circle the Earth more than twice."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-15-02",
+      "category": "people",
+      "prompt": "How many languages are spoken in the world?",
+      "answer": 7000,
+      "unit": "languages",
+      "reasoning": [
+        "Linguists catalogue roughly seven thousand living languages — though a few dozen dominate, and hundreds have fewer than a thousand speakers left."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-15-03",
+      "category": "geography",
+      "prompt": "How high is Mount Everest, in metres?",
+      "answer": 8849,
+      "unit": "metres",
+      "reasoning": [
+        "Commercial airliners cruise at ~11,000 m, and Everest reaches about four-fifths of that.",
+        "The 2020 survey fixed it at 8,848.86 m."
+      ],
+      "difficulty": 2
+    }
+  ]
+}
