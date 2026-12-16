@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "date": "2026-12-16",
+  "gameNumber": 169,
+  "generatedAt": "2026-12-16T11:37:28.992Z",
+  "model": "gemini-3.5-flash-lite",
+  "generationMode": "fallback",
+  "questions": [
+    {
+      "id": "2026-12-16-01",
+      "category": "transport",
+      "prompt": "How many kilometres of railway track are there in Great Britain?",
+      "answer": 16000,
+      "unit": "kilometres",
+      "reasoning": [
+        "Britain is ~1,000 km end to end.",
+        "A dense web of main lines plus branches multiplies that length roughly fifteen-fold."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-16-02",
+      "category": "space",
+      "prompt": "How many minutes does sunlight take to reach the Earth?",
+      "answer": 8,
+      "unit": "minutes",
+      "reasoning": [
+        "Light travels 300,000 km per second and the Sun is ~150 million km away.",
+        "Divide the two and you get just over 8 minutes."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-16-03",
+      "category": "people",
+      "prompt": "How many times does a human heart beat in a day?",
+      "answer": 100000,
+      "unit": "beats",
+      "reasoning": [
+        "About 70 beats a minute, times 60 minutes, times 24 hours: 70 × 60 × 24 ≈ 100,800.",
+        "Your heart beats around a hundred thousand times before each sunrise."
+      ],
+      "difficulty": 2
+    }
+  ]
+}
