@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "date": "2026-12-18",
+  "gameNumber": 171,
+  "generatedAt": "2026-12-18T04:57:43.998Z",
+  "model": "gemini-3.5-flash-lite",
+  "generationMode": "fallback",
+  "questions": [
+    {
+      "id": "2026-12-18-01",
+      "category": "people",
+      "prompt": "How many kilometres of blood vessels are in the human body?",
+      "answer": 100000,
+      "unit": "kilometres",
+      "reasoning": [
+        "Arteries and veins are only the start — billions of capillaries do most of the length.",
+        "Laid end to end they would circle the Earth more than twice."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-18-02",
+      "category": "transport",
+      "prompt": "How many bicycles are there in the Netherlands?",
+      "answer": 23000000,
+      "unit": "bicycles",
+      "reasoning": [
+        "The Dutch own more bikes than there are people — about 1.3 per person across 17.5 million residents.",
+        "Cycling truly outnumbers the population."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-18-03",
+      "category": "geography",
+      "prompt": "How many people live in the Tokyo metropolitan area?",
+      "answer": 37000000,
+      "unit": "people",
+      "reasoning": [
+        "Greater Tokyo holds about a third of Japan's population.",
+        "It is the largest urban area on Earth — more people than all of Canada."
+      ],
+      "difficulty": 2
+    }
+  ]
+}
