@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "date": "2026-12-20",
+  "gameNumber": 173,
+  "generatedAt": "2026-12-20T04:39:22.626Z",
+  "model": "gemini-3.5-flash-lite",
+  "generationMode": "llm",
+  "questions": [
+    {
+      "prompt": "How many characters fit in a standard SMS message?",
+      "answer": 160,
+      "unit": "characters",
+      "category": "technology",
+      "reasoning": [
+        "GSM 7-bit alphabet encoding allows 1120 bits per standard message.",
+        "Dividing 1120 bits by 7 bits per character yields 160 characters."
+      ],
+      "difficulty": 1,
+      "id": "2026-12-20-01"
+    },
+    {
+      "prompt": "How many languages are spoken in the world?",
+      "answer": 7000,
+      "unit": "languages",
+      "category": "culture",
+      "reasoning": [
+        "Linguistic surveys estimate between 6000 and 7500 distinct living languages globally.",
+        "Papua New Guinea and Indonesia alone account for over 1500 languages due to high geographic isolation.",
+        "Combining regional estimates points closely to around 7000."
+      ],
+      "difficulty": 2,
+      "id": "2026-12-20-02"
+    },
+    {
+      "prompt": "How many runners finish a typical London Marathon event?",
+      "answer": 45000,
+      "unit": "people",
+      "category": "sport",
+      "reasoning": [
+        "Recent London Marathon events typically feature around 50000 starters.",
+        "The completion rate for major marathons among starters is usually around 90 percent.",
+        "Multiplying 50000 starters by a 0.90 finish rate yields approximately 45000 finishers."
+      ],
+      "difficulty": 2,
+      "id": "2026-12-20-03"
+    }
+  ]
+}
