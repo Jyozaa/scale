@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "date": "2026-12-22",
+  "gameNumber": 175,
+  "generatedAt": "2026-12-22T06:24:28.989Z",
+  "model": "gemini-3.5-flash-lite",
+  "generationMode": "fallback",
+  "questions": [
+    {
+      "id": "2026-12-22-01",
+      "category": "food",
+      "prompt": "How many cups of tea are drunk in Britain each day?",
+      "answer": 100000000,
+      "unit": "cups",
+      "reasoning": [
+        "About 67 million residents averaging well over a cup each — builders' brews, afternoon teas and everything between.",
+        "The kettle rarely rests."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-22-02",
+      "category": "nature",
+      "prompt": "How many trees are on Earth?",
+      "answer": 3000000000000,
+      "unit": "trees",
+      "reasoning": [
+        "Satellite surveys plus ground plots suggest ~400 trees per person across 8 billion people.",
+        "Forests still outnumber us enormously."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-22-03",
+      "category": "food",
+      "prompt": "How many calories are in a Big Mac?",
+      "answer": 550,
+      "unit": "calories",
+      "reasoning": [
+        "Two patties (~500 kcal of beef), a bun (~150) and sauce plus cheese — minus a little rounding in the official tables.",
+        "A full meal with fries and a drink is roughly double."
+      ],
+      "difficulty": 2
+    }
+  ]
+}
