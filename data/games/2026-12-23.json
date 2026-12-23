@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "date": "2026-12-23",
+  "gameNumber": 176,
+  "generatedAt": "2026-12-23T05:43:53.120Z",
+  "model": "gemini-3.5-flash-lite",
+  "generationMode": "llm",
+  "questions": [
+    {
+      "prompt": "How many total individual pages of paper are consumed by all commercial print magazines published monthly across the United States in a single year?",
+      "answer": 12000000000,
+      "unit": "pages",
+      "category": "publishing",
+      "reasoning": [
+        "Estimate there are about 300 active major monthly print magazines in the United States.",
+        "Assume each magazine issue averages 80 pages and prints 40,000 copies per month.",
+        "Multiply 300 magazines by 12 monthly editions to get 3,600 total issues per year, then multiply by total annual copies to reach roughly 12 billion pages."
+      ],
+      "difficulty": 3,
+      "id": "2026-12-23-01"
+    },
+    {
+      "prompt": "How many total kilograms of raw table grapes are harvested across all commercial vineyards in South Africa in a single year?",
+      "answer": 350000000,
+      "unit": "kilograms",
+      "category": "agriculture",
+      "reasoning": [
+        "South Africa is a major southern hemisphere grape exporter with roughly 20,000 hectares of table grape vineyards.",
+        "Average table grape yield is approximately 17,500 kilograms per hectare.",
+        "Multiply 20,000 hectares by 17,500 kilograms per hectare to arrive at an annual total of 350 million kilograms."
+      ],
+      "difficulty": 2,
+      "id": "2026-12-23-02"
+    },
+    {
+      "prompt": "How many total litres of water are contained within all active municipal water filtration and treatment tanks across the public water supply network of Canada?",
+      "answer": 450000000,
+      "unit": "litres",
+      "category": "infrastructure",
+      "reasoning": [
+        "Canada has roughly 4,000 municipal water treatment plants serving various communities nationwide.",
+        "Assume an average plant operates a set of large clarifiers, settling, and filtration tanks holding a combined average volume of about 112,500 litres.",
+        "Multiply 4,000 treatment facilities by 112,500 litres to yield a total volume of 450 million litres."
+      ],
+      "difficulty": 2,
+      "id": "2026-12-23-03"
+    }
+  ]
+}
