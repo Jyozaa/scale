@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "date": "2026-12-24",
+  "gameNumber": 177,
+  "generatedAt": "2026-12-24T05:46:47.015Z",
+  "model": "gemini-3.5-flash-lite",
+  "generationMode": "fallback",
+  "questions": [
+    {
+      "id": "2026-12-24-01",
+      "category": "geography",
+      "prompt": "How many islands does Greece have?",
+      "answer": 6000,
+      "unit": "islands",
+      "reasoning": [
+        "Only ~200 are inhabited, but cartographers count every rocky islet.",
+        "The official tally falls somewhere between 1,200 and 6,000 depending on definition — six thousand is the widely cited figure."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-24-02",
+      "category": "people",
+      "prompt": "How many bones are in the adult human body?",
+      "answer": 206,
+      "unit": "bones",
+      "reasoning": [
+        "Babies start with ~300, but many fuse as we grow.",
+        "Half of the adult total sits in the hands and feet alone."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-24-03",
+      "category": "nature",
+      "prompt": "How many ants are on Earth?",
+      "answer": 20000000000000000,
+      "unit": "ants",
+      "reasoning": [
+        "About 2.5 million ants for every human.",
+        "Ecologists reached this by sampling leaf litter worldwide and scaling up — the total biomass rivals humanity's."
+      ],
+      "difficulty": 2
+    }
+  ]
+}
