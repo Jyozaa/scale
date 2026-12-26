@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "date": "2026-12-26",
+  "gameNumber": 179,
+  "generatedAt": "2026-12-26T05:32:22.294Z",
+  "model": "gemini-3.5-flash-lite",
+  "generationMode": "fallback",
+  "questions": [
+    {
+      "id": "2026-12-26-01",
+      "category": "nature",
+      "prompt": "How many litres of water does one person use at home each day?",
+      "answer": 140,
+      "unit": "litres",
+      "reasoning": [
+        "One shower is ~60 litres and a few toilet flushes add ~30 more.",
+        "Cooking, laundry and taps make up the rest — roughly one full bathtub."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-26-02",
+      "category": "people",
+      "prompt": "How many steps does the average adult take in a day?",
+      "answer": 7500,
+      "unit": "steps",
+      "reasoning": [
+        "A brisk 30-minute walk is about 3,500 steps.",
+        "Add pottering around home, work and errands and most studies land between 5,000 and 8,000."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-26-03",
+      "category": "transport",
+      "prompt": "How many bicycles are there in the Netherlands?",
+      "answer": 23000000,
+      "unit": "bicycles",
+      "reasoning": [
+        "The Dutch own more bikes than there are people — about 1.3 per person across 17.5 million residents.",
+        "Cycling truly outnumbers the population."
+      ],
+      "difficulty": 2
+    }
+  ]
+}
