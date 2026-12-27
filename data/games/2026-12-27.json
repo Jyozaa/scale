@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "date": "2026-12-27",
+  "gameNumber": 180,
+  "generatedAt": "2026-12-27T05:21:56.232Z",
+  "model": "gemini-3.5-flash-lite",
+  "generationMode": "fallback",
+  "questions": [
+    {
+      "id": "2026-12-27-01",
+      "category": "people",
+      "prompt": "How many steps does the average adult take in a day?",
+      "answer": 7500,
+      "unit": "steps",
+      "reasoning": [
+        "A brisk 30-minute walk is about 3,500 steps.",
+        "Add pottering around home, work and errands and most studies land between 5,000 and 8,000."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-27-02",
+      "category": "people",
+      "prompt": "How many words are in the English language?",
+      "answer": 170000,
+      "unit": "words",
+      "reasoning": [
+        "The Oxford English Dictionary lists ~170,000 words in current use.",
+        "An educated adult actively uses only 20,000–30,000 of them."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2026-12-27-03",
+      "category": "technology",
+      "prompt": "How many minutes of video are uploaded to YouTube every minute?",
+      "answer": 30000,
+      "unit": "minutes",
+      "reasoning": [
+        "Creators upload ~500 hours of video per minute — twenty days of footage every sixty seconds.",
+        "Nobody could ever watch it all."
+      ],
+      "difficulty": 2
+    }
+  ]
+}
