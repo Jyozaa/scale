@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "date": "2026-12-28",
+  "gameNumber": 181,
+  "generatedAt": "2026-12-28T05:52:21.063Z",
+  "model": "gemini-3.5-flash-lite",
+  "generationMode": "llm",
+  "questions": [
+    {
+      "prompt": "How many total kilograms of honey are produced by all managed beehives in New Zealand in a single year?",
+      "answer": 25000000,
+      "unit": "kilograms",
+      "category": "nature",
+      "reasoning": [
+        "New Zealand has approximately 700000 active beehives.",
+        "Each managed beehive produces an average of about 35 kilograms of honey per year.",
+        "Multiplying 700000 hives by 35 kilograms yields 24500000 kilograms, which rounds to about 25000000."
+      ],
+      "difficulty": 2,
+      "id": "2026-12-28-01"
+    },
+    {
+      "prompt": "How many hours of battery life does a standard laptop provide under typical continuous office use?",
+      "answer": 10,
+      "unit": "hours",
+      "category": "technology",
+      "reasoning": [
+        "Modern ultraportable laptops generally feature batteries with a capacity around 50 to 60 watt-hours.",
+        "Typical office workloads consume about 5 to 6 watts of power on average.",
+        "Dividing the total capacity by the power consumption rate gives roughly 10 hours of active use."
+      ],
+      "difficulty": 1,
+      "id": "2026-12-28-02"
+    },
+    {
+      "prompt": "How many total litres of water are contained in a standard backyard rectangular swimming pool measuring 10 metres long by 5 metres wide with an average depth of 1.5 metres?",
+      "answer": 75000,
+      "unit": "litres",
+      "category": "everyday life",
+      "reasoning": [
+        "Calculate the volume in cubic metres by multiplying length, width, and average depth: 10m x 5m x 1.5m = 75 cubic metres.",
+        "Each cubic metre contains 1000 litres of water.",
+        "Multiply 75 cubic metres by 1000 litres to get 75000 litres."
+      ],
+      "difficulty": 1,
+      "id": "2026-12-28-03"
+    }
+  ]
+}
