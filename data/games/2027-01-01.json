@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "date": "2027-01-01",
+  "gameNumber": 185,
+  "generatedAt": "2027-01-01T06:22:56.479Z",
+  "model": "gemini-3.5-flash-lite",
+  "generationMode": "fallback",
+  "questions": [
+    {
+      "id": "2027-01-01-01",
+      "category": "technology",
+      "prompt": "How many letters fit in a standard SMS message?",
+      "answer": 160,
+      "unit": "characters",
+      "reasoning": [
+        "The 160-character limit came from a 1980s engineer's test message format — short enough to fit the signalling channel, long enough for a thought."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2027-01-01-02",
+      "category": "geography",
+      "prompt": "How many public library outlets are there in the United States?",
+      "answer": 16000,
+      "unit": "libraries",
+      "reasoning": [
+        "There are ~3,000 counties in the US, each with a handful of branches on average.",
+        "The official count of outlets is a little over 16,000."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2027-01-01-03",
+      "category": "geography",
+      "prompt": "How many bricks are in the Empire State Building?",
+      "answer": 10000000,
+      "unit": "bricks",
+      "reasoning": [
+        "The tower has about 200,000 cubic feet of masonry set into its steel frame.",
+        "A standard brick plus mortar fills roughly that volume ten million times over."
+      ],
+      "difficulty": 2
+    }
+  ]
+}
