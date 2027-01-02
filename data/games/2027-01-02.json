@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "date": "2027-01-02",
+  "gameNumber": 186,
+  "generatedAt": "2027-01-02T05:46:43.997Z",
+  "model": "gemini-3.5-flash-lite",
+  "generationMode": "fallback",
+  "questions": [
+    {
+      "id": "2027-01-02-01",
+      "category": "transport",
+      "prompt": "How many runners finish the London Marathon each year?",
+      "answer": 50000,
+      "unit": "runners",
+      "reasoning": [
+        "Around 50,000–55,000 finishers stream across Tower Bridge each spring — running shoulder to shoulder for most of the 42 kilometres."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2027-01-02-02",
+      "category": "people",
+      "prompt": "How many bones are in the adult human body?",
+      "answer": 206,
+      "unit": "bones",
+      "reasoning": [
+        "Babies start with ~300, but many fuse as we grow.",
+        "Half of the adult total sits in the hands and feet alone."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "2027-01-02-03",
+      "category": "geography",
+      "prompt": "How many bricks are in the Empire State Building?",
+      "answer": 10000000,
+      "unit": "bricks",
+      "reasoning": [
+        "The tower has about 200,000 cubic feet of masonry set into its steel frame.",
+        "A standard brick plus mortar fills roughly that volume ten million times over."
+      ],
+      "difficulty": 2
+    }
+  ]
+}
